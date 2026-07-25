@@ -1,0 +1,4 @@
+#!/bin/bash
+cd desktop
+npm install
+npm start
